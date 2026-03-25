@@ -63,7 +63,6 @@ for (let i = 1; i <= 3; i++) {
 }
 */
 
-
 //ZAD5
 /*
 for (let i = 1; i <= 4; i++) {
@@ -211,6 +210,8 @@ console.log(fruits.includes("яблоко")); // true
 console.log(fruits.includes("манго")); // false
 */
 
+/*
+//zad4
 let city = ["Камышин", "Волгоград", "Нижний Новгород", "Высокогорье"];
 
 for (let gor of city) {
@@ -219,3 +220,80 @@ for (let gor of city) {
         console.log(gor.indexOf("Камышин"))
     }
 }
+    */
+
+/*
+let user2 = {
+    name: "Ivan",
+    age: 20,
+    isStudent: true,
+    sayHello: function() {
+        console.log(`Hello, my name is ${name}`);
+    },
+};
+
+console.log(user2);
+
+console.log(user2.name);
+console.log(user2.age);
+
+user2.sayHello();
+*/
+
+/*
+//zad1
+let book = {
+    title: "ДамирСтан",
+    author: "Дамир Рифатович Рахматулин",
+    year: "12.12.1912"
+}
+console.log(book.title)
+console.log(book.author)
+console.log(book.year)
+
+book.year = "12.12.1812"
+
+console.log(book.year)
+*/
+
+/*
+user2.age = 30;
+user2.name = "Кирилл";
+delete user2.isStudent;
+console.log(user2);
+*/
+
+/* 
+//zad2
+let car = {
+    brand: "Toyota",
+    year: 2020,
+    getInfo: function() {
+        console.log(`Автомобиль: ${brand}, год производства: ${year}.`)
+    },
+};
+*/
+
+for (let key in user2) {
+  console.log(key + ": " + user2[key]);
+}
+
+//zad3
+let product = {
+  name: "Молоко",
+  age: "3 года"
+};
+for (let n1 in product) {
+    console.log(n1 + ": " + product[n1]);
+}
+
+let student = {
+    name: "Grig",
+    skills: ["HTML", "CSS", "JS"],
+    address: {
+        city: "Volschzky",
+        street: "Pushkina",
+    },
+};
+console.log(student.skills[0]);
+console.log(student.address.city);
